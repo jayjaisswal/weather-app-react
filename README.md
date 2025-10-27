@@ -39,13 +39,3 @@ A **responsive** and **modern weather application** built using **React (Vite)**
 
 ---
 
-## ⚙️ Folder Structure
-
-src/
-┣ api/
-┃ ┗ urls.js
-┣ components/
-┃ ┣ WeatherCard.jsx
-┃ ┗ SearchBox.jsx
-┣ App.jsx
-┗ main.jsx
